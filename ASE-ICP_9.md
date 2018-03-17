@@ -1,0 +1,24 @@
+Name - Aravind Sheri, Class ID - 36, Team - 10-2
+
+Technical Partner: Name - Sharath Koppu, Class ID - 13, Team - 10-2
+
+Problem Statement:
+1. Create a new collection (database table) in your Mlab account and add a user 
+2. Create a document and insert in to the database
+3. Perform a search on the database using the phone number and display the results in the console
+
+Steps involved in creation of the project:
+1. Created an account in MLAB and created a project in the account so that data storage space is created for the project 
+   and we can write into the data storage space and retrieve the data. 
+2. Created a user root so that we can add data using the url provided to the user root and retrieve the data.
+3. Created a project in webstorm create and created a MongoDB connection for the project we created in MLAB.
+4. We need to insert the data or a document which contains the user data into the database of the project created in Mlab.
+5. In insertData javascript file, created database connection by providing the user name and the password so that the data 
+   or document data will be inserted into the project.
+6. After inserting the data we need to retrieve the data using retrieval methods.
+7. In SearchData, we retrieved the data for a particular user by using particular or a unique record value like Phone 
+   Number.
+8. The results for the particular user or a data is printed in the console of the project.
+9. The data in the Mlab database is very secure and retrieval of the data is very fast and very much useful for small 
+   applications where less storage is needed.
+
